@@ -4,6 +4,11 @@ During internal discussions, it became apparent that the primary off-ramp for Au
 
 After understanding the business need, two AI technologies were identified that solve this problem. Natural Language Processing (NLP) and Machine Learning (ML) could be combined using a Python code in order to use the hundreds of thousands of lines of free text to train an AI to automatically classify contentions with an 80 to 90% accuracy. This code is the working model that hopefully will increase the service provided to all Veterans by the VA.
 
+When the code is complete, a working version will be released here: www.nimbusward.com/LinneausClassifier.html
+
+***
+
+
 The Linnaeus Classifier is named for [Carl Linnaeus](https://en.wikipedia.org/wiki/Carl_Linnaeus) who is recognized as the father of modern taxonomy. The goal of this small application is to automatically classify data in accordance with the model that is built using machine learning within the [Model Builder](https://github.com/BGebken/Model-Builder-Linnaeus-Classifier). Since this is the deployable application, all documentation and project tracking will be done here. 
 
 This project wouldn't have happened without [Alex and his tutorial ](https://github.com/ameasure/autocoding-class/blob/master/machine_learning.ipynb)on Python, the scikit-learn, and using pandas to create machine learning models. Thanks Alex for all your help! 
